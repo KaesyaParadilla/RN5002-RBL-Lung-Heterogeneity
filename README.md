@@ -1,6 +1,6 @@
 # Analysis of Lung Tissue Heterogeneity on Photon Attenuation and Collision Kerma Estimation
 
-**RN5002 – Nuclear Systems Applications | Research-Based Learning Project**
+**RN5002 - Nuclear Systems Applications | Research-Based Learning Project**
 
 A Python-based numerical simulation investigating the influence of lung tissue heterogeneity on primary photon attenuation, energy fluence distribution, and collision kerma estimation in a simplified layered phantom.
 
@@ -66,12 +66,12 @@ The calculations are performed along the phantom depth using a discretized one-d
 
 ### Simulation Scenarios
 
-**Scenario 1 – Homogeneous and Heterogeneous Phantoms**
+**Scenario 1 - Homogeneous and Heterogeneous Phantoms**
 
 - Homogeneous phantom: 20 cm soft tissue.
 - Heterogeneous phantom: 5 cm soft tissue, 10 cm lung tissue, and 5 cm soft tissue.
 
-**Scenario 2 – Lung Density Variation**
+**Scenario 2 - Lung Density Variation**
 
 Lung density is varied while maintaining a constant lung thickness of 10 cm:
 
@@ -79,7 +79,7 @@ Lung density is varied while maintaining a constant lung thickness of 10 cm:
 - 0.25 g/cm³
 - 0.31 g/cm³
 
-**Scenario 3 – Lung Thickness Variation**
+**Scenario 3 - Lung Thickness Variation**
 
 Lung thickness is varied while maintaining a constant density of 0.25 g/cm³:
 
@@ -182,7 +182,7 @@ Therefore, the calculated collision kerma should be interpreted as an estimate b
 ## References
 
 1. Hubbell, J. H., & Seltzer, S. M. (1995). *Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients*. NISTIR 5632. National Institute of Standards and Technology.
-2. Miften, M., Wiesmeyer, M., Kapur, A., & Ma, C.-M. (2001). Comparison of RTP dose distributions in heterogeneous phantoms with the BEAM Monte Carlo simulation system. *Journal of Applied Clinical Medical Physics, 2*(1), 21–31.
+2. Miften, M., Wiesmeyer, M., Kapur, A., & Ma, C.-M. (2001). Comparison of RTP dose distributions in heterogeneous phantoms with the BEAM Monte Carlo simulation system. *Journal of Applied Clinical Medical Physics, 2*(1), 21-31.
 3. Podgorsak, E. B. (Ed.). (2005). *Radiation Oncology Physics: A Handbook for Teachers and Students*. International Atomic Energy Agency.
 
 ## Project Information
