@@ -96,9 +96,7 @@ RN5002-RBL-Lung-Heterogeneity/
 │
 ├── README.md
 ├── requirements.txt
-│
-├── notebooks/
-│   └── simulasi_atenuasi_paru.ipynb
+├── simulasi_atenuasi_paru.ipynb
 │
 ├── results/
 │   ├── figures/
