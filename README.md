@@ -150,18 +150,27 @@ jupyter notebook
 
 Open `notebooks/simulasi_atenuasi_paru.ipynb` and execute the cells sequentially.
 
+
 ## Results and Visualizations
 
-The simulation generates numerical profiles and visualizations of:
+### Scenario 1 – Homogeneous and Heterogeneous Phantoms
 
-- Relative photon intensity as a function of phantom depth.
-- Photon energy fluence distribution.
-- Collision kerma estimation.
-- Comparisons between homogeneous and heterogeneous phantom configurations.
-- Effects of lung tissue density variation.
-- Effects of lung tissue thickness variation.
+![Homogeneous and Heterogeneous Comparison](results/figures/Gambar_IV_3_perbandingan.png)
 
-The generated numerical results can also be exported into CSV format for further analysis.
+### Scenario 2 – Lung Density Variation
+
+![Lung Density Variation](results/figures/Gambar_IV_7_perbandingan.png)
+
+### Scenario 3 – Lung Thickness Variation
+
+![Lung Thickness Variation](results/figures/Gambar_IV_11_perbandingan.png)
+
+### Additional Simulation Results
+
+Additional figures and numerical results are available in the following directories:
+
+- [Simulation Figures](results/figures/)
+- [Numerical Data](results/data/)
 
 ## Model Limitations
 
