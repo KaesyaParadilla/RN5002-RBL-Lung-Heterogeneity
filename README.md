@@ -22,32 +22,33 @@ This project aims to:
 2. Analyze the influence of lung tissue density on photon intensity, energy fluence, and collision kerma estimation.
 3. Analyze the influence of lung tissue thickness on photon intensity, energy fluence, and collision kerma estimation.
 
+
 ## Methodology
 
 The simulation employs the exponential attenuation law for primary photons:
 
-\[
-I(x)=I_0\exp\left(-\sum_i\mu_i x_i\right)
-\]
+$$
+I(x)=I_0\exp\left(-\sum_i \mu_i x_i\right)
+$$
 
 The linear attenuation coefficient is determined by:
 
-\[
+$$
 \mu_i=\rho_i\left(\frac{\mu}{\rho}\right)_i
-\]
+$$
 
 For monoenergetic photons, energy fluence is calculated as:
 
-\[
+$$
 \Psi(x)=E_\gamma\Phi(x)
-\]
+$$
 
 Collision kerma is estimated using the mass energy-absorption coefficient:
 
-\[
+$$
 K_{\mathrm{col}}(x)=
 \Psi(x)\left(\frac{\mu_{\mathrm{en}}}{\rho}\right)
-\]
+$$
 
 The calculations are performed along the phantom depth using a discretized one-dimensional geometry.
 
